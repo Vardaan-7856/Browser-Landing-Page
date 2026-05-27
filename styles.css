@@ -1,0 +1,107 @@
+:root
+{
+
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html 
+{ 
+    scroll-behavior: smooth; font-size: 16px; 
+}
+body
+{
+    /* background-image: linear-gradient(to top, #09203f 0%, #537895 100%); */
+    background: url('background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: var(--text-color-primary);
+    font-family: var(--font-body);
+}
+a
+{
+    color: black;
+    text-decoration: dotted;
+    text-decoration-line: underline;
+    text-decoration-thickness: 2px;
+    margin-bottom: 10vh;
+}
+ul 
+{
+    list-style-type:none;
+    text-align: center;
+}
+hr
+{
+    border-style:dashed;
+    border-color:rgba(0, 0, 0, 0.5);
+}
+li
+{
+    color: white;
+    font-family:monospace;
+    
+}
+p{
+    color: rgba(255, 255, 255, 0.708);
+    font-style: italic;
+    font-weight: bold;
+}
+.header__welcomeMessage
+{
+    font-family:Bungee Outline;
+    font-size: 3rem;
+    font-weight: bold;  
+}
+
+.header
+{
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: auto;
+    color: white;
+    
+}
+.inputArea
+{
+    text-align: center;
+}
+.body
+{
+    width:100%;
+    height: 100vh;
+    display:grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    justify-content: space-between;
+    margin: auto;
+    padding: 30px;
+}
+
+.body__bookmarks,.body__freqVisited
+{
+    border-style:dashed;
+    border-color:rgb(30, 24, 24);
+    border-radius: 5px;
+    border-width: 1px;
+    margin: 10px;
+    padding: 5px;
+    min-height: 50vh;
+    height:max-content;
+    backdrop-filter: blur(50px);
+    box-shadow: 5px 5px rgba(83, 82, 82, 0.3);
+}
+.toDo,.toDo_imp
+{
+    background-color: rgba(255, 0, 0, 0.325);
+    border-style:dashed;
+    border-color: rgba(18, 7, 7, 0.512);
+    border-radius: 5px;
+    border-width: 1.5px;
+    margin: 10px;
+    padding: 5px;
+    min-height: 50vh;
+    height:max-content;
+    backdrop-filter: blur(10px);
+    box-shadow: 5px 5px rgba(83, 82, 82, 0.3);
+}
+

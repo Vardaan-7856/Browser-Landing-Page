@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing</title>
+    <link rel="stylesheet" href="styles.css ">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee+Outline&display=swap" rel="stylesheet">
+</head>
+<body>
+    <br>
+    <div class="header">
+        <div class="">PP</div>
+        <div class="header__welcomeMessage">Welcome, Wacky!</div>
+        <div class="header__time">Settings</div>
+    </div>
+    <br>
+    <div class="inputArea">
+        <input type="text" id="taskInput" placeholder="Type a task..."></input>
+        <button id="clearToDoBTN">Clear List</button>
+        <button id="clearToDoIMPBTN">Clear Critical</button>
+    </div>
+    <div class="body">  
+        <div class="body__freqVisited">
+            <p>Frequently Visited:</p>
+            <hr>
+
+            <br>
+            <ul>
+                <li> <a href="https://www.youtube.com/" >YouTube</a> </li>
+                <li> <a href="https://music.youtube.com" >YouTube Music</a></li>
+                <li><a href="https://www.google.com/maps" >Maps</a></li>
+                <li><a href="https://keep.google.com/u/0/" >Keep Notes</a></li>
+                <li><a href="https://onenote.cloud.microsoft/en-us/" >OneNote</a></li>
+            </ul>
+            <br>
+            <p>Kristu Jayanti:</p>      
+            <hr>
+            <br>      
+            <ul>
+                <li><a href="https://mail.google.com/mail/u/0/#inbox"> KJU - Mail</a></li>
+                <li><a href="https://www.kristujayantiexamlms.com/login/index.php" >KJU - LMS</a></li>
+                <li><a href="https://www4.tcsion.com/SelfServices/" >KJU - TCSion</a></li>
+            </ul>
+            <br>
+            <p>Socials:</p>
+            <hr>
+            <br>
+            <ul>                
+                <li><a href="https://4chan.org/" >4chan</a></li>
+                <li><a href="https://www.instagram.com/" >Instagram</a></li>
+                <li><a href="https://www.reddit.com/" >Reddit</a></li>
+            </ul>
+        </div>
+        <div class="body__bookmarks">
+            <p>Bookmarks:</p>
+            <hr>
+            <br>
+            <ul>
+                <li><a href="https://skribbl.io/"  >Skribbl</a></li>
+                <li><a href="https://github.com/" >GitHub</a></li>
+                <li><a href="https://gemini.google.com/app" >Gemini</a></li>
+                <li><a href="" >YTS</a></li>
+                <li><a href="https://fast.com/" >fast.com</a></li>
+                <li><a href="https://www.amazon.in/" >Amazon</a></li>
+                <li><a href="https://www.freecodecamp.org/" >FCC</a></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+        <div class="toDo">
+            <div class="toDo__normal">
+                <p>To Do List:</p>
+                <hr>
+
+                <br>
+                <ul id="toDo__list">
+
+                </ul>
+            </div>
+        </div>
+        <div class="toDo_imp">
+            <p>To Do Critical:</p>
+            <hr>
+            <br>
+            <ul id="toDo_imp__list">
+
+            </ul>
+
+        </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

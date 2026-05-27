@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Vardaan's Dashboard",
+  "version": "2.0",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "dashboard@vardaan.dev"
+    }
+  }
+}
