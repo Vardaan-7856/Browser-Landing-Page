@@ -30,7 +30,7 @@ function renderList() {
         const updateList = document.createElement('li');
         updateList.textContent = taskText;
 
-        updateList.addEventListener('click', () => {
+        updateList.addEventListener('dblclick', () => {
             updateList.style.textDecoration = "line-through";
             updateList.style.opacity = "0.5";
             updateList.style.transition = "all 0.3s ease";
@@ -50,7 +50,7 @@ function renderList() {
         const updateList = document.createElement('li');
         updateList.textContent = taskText;
 
-        updateList.addEventListener('click', () => {
+        updateList.addEventListener('dblclick', () => {
             updateList.style.textDecoration = "line-through";
             updateList.style.opacity = "0.5";
             updateList.style.transition = "all 0.3s ease";
